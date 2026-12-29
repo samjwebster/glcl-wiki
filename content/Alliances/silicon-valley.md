@@ -5,6 +5,13 @@ tags:
     - alliance
 ---
 
+> [!info]+ Silicon Valley
+> 
+> | | |
+> | --- | --- |
+> | **Members** | [Sam Webster](sam-webster) <br> [Matt Berlin](matt-berlin) |
+> | **Debut** | June 12, 2022 |
+
 Silicon Valley are a duo allianceship between [Sam Webster](sam-webster) and [Matt Berlin](matt-berlin). They competed for the [Tag Team](tag-team) title at the [2022 Mario Kart Grand Prix](mario-kart-2022) but were ultimately defeated by defending co-champions [Septilence](septilence) and [James Elliott](james-elliott).
 
 ## Namesake

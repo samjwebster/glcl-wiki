@@ -102,3 +102,9 @@
 // h1, h2, h3, h4 {
 //   clear: both;
 // }
+
+// Title history tables: give the 7th column (Notes) room so rows stay short
+article table th:nth-child(7),
+article table td:nth-child(7) {
+  min-width: 18rem;
+}

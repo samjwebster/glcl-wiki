@@ -5,6 +5,15 @@ tags:
     - event
 ---
 
+> [!info]+ Valorant Free For All (2025)
+> ![[Images/events/valorant-2025.webp]]
+> > Promotional poster featuring [Big S](sam-webster), [James Elliott](james-elliott), and [Septilence](septilence)
+> 
+> | | |
+> | --- | --- |
+> | **Date** | August 9, 2025 |
+> | **Theme song** | “Teardrops” by Bring Me the Horizon |
+
 The 2025 Valorant Free For All was a three-way match for the [Intercontinental Title](intercontinental) between defending champion [Septilence](septilence), rival [James Elliott](james-elliott), and wildcard [Big S](sam-webster). Following a closely contested match, Big S captured the Intercontinental title. The event was held virtually on August 9, 2025, and streamed live on Twitch.
 
 # Lead Up

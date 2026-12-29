@@ -19,11 +19,11 @@ tags:
 > 
 > | | |
 > | --- | --- |
-> | **Born** | October 23, 2001 |
+> | **Born** | October 23 |
 > | **Debut** | November 24, 2018 |
 > | **Aliases** | Big S <br> David Copperfield (by [Connor](connor-rosciszewski)) <br> Sam, Sam, the SnapChat Filter Man (by [Septilence](septilence)) <br> B.M.O.C. <br> The Looksmaxxer <br> The Mogger <br> Fabio (by [Blue Collar Billy](billy-wager)) |
 > | **Current Titles** | [Intercontinental (3x)](intercontinental) |
-> | **Past Titles** | [Tag Team (3x)](tag-team) <br> [Universal](universal) |
+> | **Past Titles** | [Tag Team (2x)](tag-team) <br> [Universal](universal) |
 
 Sam Webster is a [GLCL competitor](tags/competitor) known for his comedic promos and outlandish personas. He made his debut in late 2018 and would go on to become a [GLCL Triple Crown Champion](tags/triple-champion) in 2025. He is best known for his appearances as “Big S”, a bizarre alter ego that oozes charisma, arrogance, and “swag”. His unconventional presentation elevated him to numerous massive title wins in 2025. Sam’s dark horse status led him to surprisingly become the second-ever GLCL competitor to hold all three major titles at the same time, cementing himself in the history books as a main event legend.
 
@@ -44,7 +44,7 @@ The Intercontinental, Tag Team, and Universal Championships were put on hiatus a
 ## The Lake County Lollygaggers (2021-2022)
 After almost two years of inactivity, the [third annual Gang Beasts World Cup](gang-beasts-2021) was announced on September 3, 2021. Leading up to the event, Sam released a confident and definitionally 'sus' monologue declaring his participation. During the November 27 competition, after an accidental headbutt knocked out his partner, [Connor](connor-rosciszewski), the two were eliminated in the first round of the tag team tournament. He would then be eliminated in the second round of the singles tournament.
 
-2022 was a rough year for Sam. A short-lived tag team stint with Matty B as Silicon Valley ended in defeat, followed by back-to-back Intercontinental tournament final losses in [Mario Kart 8](mario-kart-2022) and [Rocket League](carball-contenders-2022.md). After narrowly failing to reclaim the Intercontinental title numerous times, Sam found luck teaming with [Braden Rosciszewski](braden-rosciszewski) and [Fintan Bracken](fintan-bracken) in Rocket League as [The Lake County Lollygaggers](lake-county-lollygaggers). The trio won Tag Team gold, Sam’s first in his career, on December 18. Unfortunately, they lost the titles only 12 days later in the [Ultimate Chicken Horse Smackdown](ultimate-chicken-horse-2022.md). Sam had a notably poor performance in the singles tournament, getting eliminated in the first round by [Big Bad Billy](billy-wager) and an extremely intoxicated [Fintan](fintan-bracken).
+2022 was a rough year for Sam. A short-lived tag team stint with Matty B as Silicon Valley ended in defeat, followed by back-to-back Intercontinental tournament final losses in [Mario Kart 8](mario-kart-2022) and [Rocket League](carball-contenders-2022). After narrowly failing to reclaim the Intercontinental title numerous times, Sam found luck teaming with [Braden Rosciszewski](braden-rosciszewski) and [Fintan Bracken](fintan-bracken) in Rocket League as [The Lake County Lollygaggers](lake-county-lollygaggers). The trio won Tag Team gold, Sam’s first in his career, on December 18. Unfortunately, they lost the titles only 12 days later in the [Ultimate Chicken Horse Smackdown](ultimate-chicken-horse-2022). Sam had a notably poor performance in the singles tournament, getting eliminated in the first round by [Big Bad Billy](billy-wager) and an extremely intoxicated [Fintan](fintan-bracken).
 
 In early 2023, Sam fled to California, citing a need to “return to the drawing board”. 
 
@@ -56,7 +56,7 @@ On June 14, 2025, Sam returned to compete in his first match in 2 and a half yea
 
 On July 11, Sam defeated [Professor Cube](devan-welch) to retain the [Universal title](universal) in GamePigeon 8Ball. A week later, Sam reverted to his “Big S” persona to drop [an incendiary diss track on the entire GLCL](big-s-diss). He later revealed his plan to capture the [Tag Team](tag-team) and [Intercontinental](intercontinental) titles by the end of the year in order to become the “swaggiest” competitor in the GLCL. On August 1, the GLCL announced that Big S would compete in the [Valorant Free For All](valorant-2025), a three-way match against [Septilence](septilence) and [James Elliott](james-elliott) for the GLCL [Intercontinental Championship](intercontinental). On August 9, Big S defeated Septilence and James in an upset victory and achieving his third Intercontinental Champion status. After the match, Big S boasted that his mission was two-thirds from completion. Dubbing himself the “InterUniversal Champion”, he announced that he was on the lookout for a tag team partner that didn’t mind sharing the spotlight with him. 
 
-On September 12, Big S ran into [The Twins](twins). Despite an attempt at casual conversation, [Braden](braden-rosciszewski) and [Connor Rosciszewski](rosciszewski) reacted with hostility and vowed to go after Big S’s Universal and Intercontinental titles. On October 20, Big S bumped into [Anthony Iacovone](anthony-iacovone) and convinced The Outlaw to be his tag team partner, successfully appealing to Anthony’s animosity towards the GLCL [Tag Team](tag-team) Champions [Jade Rush](jade-rush) & [Emily O’Neil](emily-oneil).
+On September 12, Big S ran into [The Twins](twins). Despite an attempt at casual conversation, [Braden](braden-rosciszewski) and [Connor Rosciszewski](connor-rosciszewski) reacted with hostility and vowed to go after Big S’s Universal and Intercontinental titles. On October 20, Big S bumped into [Anthony Iacovone](anthony-iacovone) and convinced The Outlaw to be his tag team partner, successfully appealing to Anthony’s animosity towards the GLCL [Tag Team](tag-team) Champions [Jade Rush](jade-rush) & [Emily O’Neil](emily-oneil).
 
 At [Halloween Horror](halloween-horror-2025) on October 22, Big S defeated [Charlie Nunes](charlie-nunes) in Portal 2 to retain the GLCL Intercontinental Championship. 
 
@@ -77,54 +77,54 @@ During the formative years of the GLCL, when the majority of the [competitor](ta
 Following the GLCL's return from its COVID-19 hiatus in 2021, Sam honed his creative direction. Rather than engaging with established characters, active rivalries, or the league's overarching storylines, he instead delivered absurd, detached appearances and anecdotes during promotional packages. His gimmick was formalized in 2023 after debuting his alter ego, Big S. Characterized by an aloof disregard for traditional league narratives, high-energy charisma, and unmistakable "swag", the persona quickly gained traction. 
 
 Big S was elevated to main-event status in 2025, marked by feuds with high-profile competitors over the [Intercontinental Championship](intercontinental), including GLCL veterans [Septilence](septilence), [James Elliott](james-elliott), and [Anthony Iacovone](anthony-iacovone). The competitive and narrative success of these matches permanently solidified Sam's status as a premier main-event competitor.
-<!-- 
 
-Appearances
-Tournaments
-Gang Beasts World Cup 2018
-Mario Super Sluggers World Series 2019
-Gang Beasts World Cup 2019
-Just Dance 4 Invitational (2019)
-Gang Beasts World Cup 2021
-Mario Kart Grand Prix 2022
-Ultimate Chicken Horse Smackdown (2022)
-Mario Kart Grand Prix 2025
-Boomerang Fu: TURF WARS (2025)
-Trailers
-Super Smash Bros. for Wii U (2018)
-Gang Beasts World Cup 2019
-Gang Beasts World Cup 2021
-Mario Kart Grand Prix 2023
-Valorant: Septilence v James v Big S (2025)
-Portal 2: Big S v Charlie Teaser (2025)
-Clone Hero: Best of the Best Trailer (2026)
+# Appearances
 
-Entrance themes
-None (occasionally followed by boos)
-November 27, 2021 - present
-“It’s Everyday Bro” by Jake Paul (as Big S)
-August 9, 2025 - present
-Quotes
+> [!note]- Tournaments (9)
+> - [Gang Beasts World Cup](gang-beasts-2018) 2018
+> - [Mario Super Sluggers World Series](mario-super-sluggers-2019) 2019
+> - [Gang Beasts World Cup](gang-beasts-2019) 2019
+> - [Just Dance 4 Invitational](just-dance-2019) (2019)
+> - [Gang Beasts World Cup](gang-beasts-2021) 2021
+> - [Mario Kart Grand Prix](mario-kart-2022) 2022
+> - [Ultimate Chicken Horse Smackdown](ultimate-chicken-horse-2022) (2022)
+> - [Mario Kart Grand Prix](mario-kart-2025) 2025
+> - [Boomerang Fu: TURF WARS](boomerang-fu-2025) (2025)
 
-“There is a Gang Beasts tournament among us.”
-Webster prior to the Gang Beasts World Cup 2021
+> [!note]- Trailers (7)
+> - Super Smash Bros. for Wii U (2018)
+> - Gang Beasts World Cup 2019
+> - Gang Beasts World Cup 2021
+> - Mario Kart Grand Prix 2023
+> - Valorant: Septilence v James v Big S (2025)
+> - Portal 2: Big S v Charlie Teaser (2025)
+> - Clone Hero: Best of the Best Trailer (2026)
 
-“Big S is forever.”
-Big S after winning the GLCL Intercontinental Championship in 2025
+# Quotes
 
-“Playing big dog, are we? Well listen here, Air Bud. I’m the big man on campus now.”
-Big S to Anthony Iacovone in October 2025
+> “There is a Gang Beasts tournament among us.”
+>
+> — Webster prior to the Gang Beasts World Cup 2021
 
-“I’m proud to be one of two men [to hold all three GLCL titles at once]. But know– I am one of one man to do one thing: be Big S. Welcome to history.”
-Big S at Boomerang Fu: TURF WARS in December 2025
-Championships and accomplishments
+> “Big S is forever.”
+>
+> — Big S after winning the GLCL Intercontinental Championship in 2025
 
-GLCL Intercontinental Championship (three times, current)
-GLCL Tag Team Championship (two times, current) – with Fintan Bracken and Braden Rosciszewski (1), and Anthony Iacovone (1)
-GLCL Universal Championship (one time, current)
-Double champion
-Tenth Triple Crown Champion
-Winner of the GLCL Mario Super Sluggers World Series (2019)
-Triple champion
-Second-ever triple champion
- -->
+> “Playing big dog, are we? Well listen here, Air Bud. I’m the big man on campus now.”
+>
+> — Big S to [Anthony Iacovone](anthony-iacovone) in October 2025
+
+> “I’m proud to be one of two men [to hold all three GLCL titles at once]. But know– I am one of one man to do one thing: be Big S. Welcome to history.”
+>
+> — Big S at Boomerang Fu: TURF WARS in December 2025
+
+# Championships and Accomplishments
+
+- [GLCL Intercontinental Championship](intercontinental) (three times, current)
+- [GLCL Tag Team Championship](tag-team) (two times) – with [Fintan Bracken](fintan-bracken) and [Braden Rosciszewski](braden-rosciszewski) (1), and [Anthony Iacovone](anthony-iacovone) (1)
+- [GLCL Universal Championship](universal) (one time)
+- Double champion
+- Tenth [Triple Crown](triple-crown) Champion
+- Winner of the GLCL [Mario Super Sluggers World Series](mario-super-sluggers-2019) (2019)
+- Triple champion
+    - Second-ever triple champion

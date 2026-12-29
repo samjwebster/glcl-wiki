@@ -15,7 +15,7 @@ tags:
 > 
 > | | |
 > | --- | --- |
-> | **Born** | October 2, 1999 |
+> | **Born** | October 2 |
 > | **Debut** | January 28, 2017 |
 > | **Aliases** | - God (by themself) <br> - Old Man (by [Anthony Iacovone](anthony-iacovone)) |
 > | **Past Titles** | [Intercontinental (4x)](intercontinental) <br> [Tag Team (2x)](tag-team) <br> [Universal (4x)](universal) | 
@@ -46,13 +46,13 @@ On October 21, [Braden Rosciszewski](braden-rosciszewski) challenged James to a 
 
 [Bri Reilly](bri-reilly) issued a challenge to James in Guitar Hero III: Legends of Rock. On November 22, the two competed in a nearly four-hour match. Bri eventually emerged victorious, silencing the champion and capturing the [Intercontinental](intercontinental) title.
 
-James continued a competitive decline, losing in the second round of the [Super Smash Bros. Brawl Invitational](super-smash-bros-2017) on December 30. On January 13, James met [Connor Roscizewski](connor-rosciszewski) in the finals of the [WWE 2K18 Spice Cube Invitational](wwe-2018). In a brutal Last Man Standing match, Connor prevailed over James. This loss incited a deep resentment from James toward Connor.
+James continued a competitive decline, losing in the second round of the [Super Smash Bros. Brawl Invitational](super-smash-bros-2017) on December 30. On January 13, James met [Connor Rosciszewski](connor-rosciszewski) in the finals of the [WWE 2K18 Spice Cube Invitational](wwe-2018). In a brutal Last Man Standing match, Connor prevailed over James. This loss incited a deep resentment from James toward Connor.
 
 James soon challenged [Connor](connor-rosciszewski) to a rematch in Call of Duty: Modern Warfare 2. Seeing this as a chance at redemption for his previous loss in September 2017, Connor accepted. [Ryan Yanchar](ryan-yanchar) and [Braden Rosciszewski](braden-rosciszewski) both insisted that they deserved to be in the match as well, leading to the creation of a four-way match on February 16. Despite a much stronger showing by Ryan, Connor, and Braden, the [Intercontinental](intercontinental) Championship was reclaimed by James across seven rounds.
 
 James went on to defeat the debuting [Emily O’Neil](emily-oneil) and [Hannah Syrus](hannah-syrus) in the [Mario Super Sluggers World Series](mario-super-sluggers-2018). In the semifinals on April 7, however, [Septilence](septilence) defeated James, eliminating them from the tournament and vacating the [Intercontinental](intercontinental) Championship.
 
-On May 19, James challenged [Septilence](septilence) for the vacant [Intercontinental](intercontinental) Championship in Gang Beasts, alongside longtime rivals [Connor](connor-rosciszewski) and [Ryan](ryan-yanchar). The four competitors battled for 25 consecutive rounds. Eventually, James, Ryan, and Mat reached a three-way, seven-win tie. In the final round, James and Mat fought on top of a hanging shipping container; James outlasted Mat to win their third [Intercontinental](intercontinental) Championship. On May 27, James defeated then-champion Connor, as well as Ryan, [Jenna Rosciszewski](jenna-rosciszewski), [Braden Roscizewski](braden-rosciszewski), and [Harry Yanchar](harry-yanchar) to win the [Universal](universal) Championship for the first time. 
+On May 19, James challenged [Septilence](septilence) for the vacant [Intercontinental](intercontinental) Championship in Gang Beasts, alongside longtime rivals [Connor](connor-rosciszewski) and [Ryan](ryan-yanchar). The four competitors battled for 25 consecutive rounds. Eventually, James, Ryan, and Mat reached a three-way, seven-win tie. In the final round, James and Mat fought on top of a hanging shipping container; James outlasted Mat to win their third [Intercontinental](intercontinental) Championship. On May 27, James defeated then-champion Connor, as well as Ryan, [Jenna Rosciszewski](jenna-rosciszewski), [Braden Rosciszewski](braden-rosciszewski), and [Harry Yanchar](harry-yanchar) to win the [Universal](universal) Championship for the first time. 
 
 [Connor](connor-rosciszewski) challenged James to a grudge match in Halo: Reach on June 1, claiming that James could not defeat him one-on-one. In the encounter, Connor managed to keep an edge on the champion, but James persistently closed the scoring gap. The game ended in a tie, leaving no clear winner. While a tie traditionally dictates that the champion retains, James chose to vacate the title out of a newfound respect for their opponent. 
 
@@ -103,63 +103,62 @@ The GLCL announced the three would face off in a [Valorant Free For All](valoran
 
 Following [Boomerang Fu: TURF WARS](boomerang-fu-2025) on December 27, 2025, James blindsided [Anthony Iacovone](anthony-iacovone) with a crowbar attack, citing a feeling of disrespect from Anthony and the rest of the GLCL. On January 2, 2026, James asserted that they were going to make an example out of Anthony. The Outlaw then claimed James was past their "expiration date" and agreed to a match in Call of Duty: Black Ops Cold War. On January 7, 2026, in a gripping duel, Anthony narrowly defeated James 4–3. Unmoved, James continued their aggressive campaign, and a rematch was subsequently scheduled in Clone Hero.
 
-<!-- 
-Persona and style
-During the original format of the GLCL, most competitors were in high school. Their personas tended to depict exaggerated versions of their real-life personalities. In James’ case, they were extremely arrogant and narcissistic. During their first reign with the Intercontinental title they became known for taking on any and all challengers with boastful confidence. Upon leaving for college in late 2018, they became apathetic towards winning titles and took on a “lone wolf” personality. After the GLCL returned from its COVID-19 hiatus in 2021, James assumed a high roller gimmick, and later a landlord persona. In the lead-up to the 2022 Mario Kart Grand Prix, they gleefully reveled in being a “parasite” and threatened to “collect rent” from their rivals. After dropping this persona, they joined Billy’s Friends in Fear alongside Jenna Rosciszewski. As a member of the Hive, they embraced a cheery veneer to conceal the dark, menacing reality of Billy’s cult-like control. They were exiled from the Hive in late 2024 and reverted to their lone wolf character.
-Appearances
-Tournaments
-Mario Super Sluggers World Series 2017
-Mario Kart Wii Grand Prix 2017
-Super Smash Bros. Brawl Classic 2017
-WWE 2K18 Spice Cube Invitational (2018)
-Mario Super Sluggers World Series 2018
-Mario Kart Wii Grand Prix 2018
-Shuffleboard Tag Team Championship Tournament (2018)
-Super Smash Bros. for Wii U Classic 2018
-Gang Beasts World Cup 2018
-Just Dance 3 Invitational (2018)
-Air Hockey Universal Championship Tournament (2018)
-Mario Kart Wii Grand Prix 2019
-Gang Beasts World Cup 2019
-Just Dance 4 Invitational (2019)
-Gang Beasts World Cup 2021
-Mario Kart Grand Prix 2022
-Septilence Presents: The GLCL Carball Contender’s Series (2022)
-Ultimate Chicken Horse Smackdown (2022)
-Mario Kart Grand Prix 2023
-Mario Kart Grand Prix 2025
-Boomerang Fu: TURF WARS (2025)
-Trailers
-Call of Duty 4: Modern Warfare: Connor v Braden v Ryan v James (2017)
-EA Sports UFC 2: James v Ryan (2017)
-Super Smash Bros. Brawl Classic 2017
-WWE 2K18 Spice Cube Invitational
-Call of Duty: Modern Warfare 2: Connor v Braden v Ryan v James (2018)
-Halo: Reach: Connor v James (2018)
-Super Smash Bros. for Wii U (2018)
-Call of Duty: Modern Warfare 3: Connor v Braden v Ryan v James (2018)
-Peggle: Connor v Braden (2019)
-Gang Beasts World Cup 2019
-Gang Beasts World Cup 2021
-Just Dance Greatest Hits Invitational (2021)
-Mario Kart Grand Prix 2023
-Valorant: Septilence v James v Big S (2025)
+# Persona and Style
 
-Entrance themes
-“Electrifying” by Jim Johnston
-February 16, 2018 - August 7, 2018
-“I Bring the Darkness (End of Days) by CFO$
-November 25, 2018 - November 30, 2019
-“Back to School - Mini Maggit” by Deftones
-December 27, 2019
-“Spit” by Kittie
-November 27, 2021 - present
+During the original format of the GLCL, most competitors were in high school. Their personas tended to depict exaggerated versions of their real-life personalities. In James’ case, they were extremely arrogant and narcissistic. During their first reign with the [Intercontinental](intercontinental) title they became known for taking on any and all challengers with boastful confidence. Upon leaving for college in late 2018, they became apathetic towards winning titles and took on a “lone wolf” personality. After the GLCL returned from its COVID-19 hiatus in 2021, James assumed a high roller gimmick, and later a landlord persona. In the lead-up to the 2022 [Mario Kart Grand Prix](mario-kart-2022), they gleefully reveled in being a “parasite” and threatened to “collect rent” from their rivals. After dropping this persona, they joined [Billy](billy-wager)’s [Friends in Fear](friends-in-fear) alongside [Jenna Rosciszewski](jenna-rosciszewski). As a member of [the Hive](hive), they embraced a cheery veneer to conceal the dark, menacing reality of Billy’s cult-like control. They were exiled from the Hive in late 2024 and reverted to their lone wolf character.
 
-Championships and accomplishments
+# Appearances
 
-GLCL Intercontinental Championship (four times)
-GLCL Tag Team Championship (two times, longest-reigning) – with Jenna Rosciszewski (1), and Septilence (1)
-GLCL Universal Championship (four times)
-Double champion
-Winner of the GLCL Gang Beasts Tag Team Cup (2021)
-With Septilence -->
+> [!note]- Tournaments (21)
+> - [Mario Super Sluggers World Series](mario-super-sluggers-2017) 2017
+> - [Mario Kart Wii Grand Prix](mario-kart-2017) 2017
+> - [Super Smash Bros. Brawl Classic 2017](super-smash-bros-2017)
+> - [WWE 2K18 Spice Cube Invitational](wwe-2018) (2018)
+> - [Mario Super Sluggers World Series](mario-super-sluggers-2018) 2018
+> - [Mario Kart Wii Grand Prix](mario-kart-2018) 2018
+> - [Shuffleboard Tag Team Championship Tournament (2018)](quiplash-dash-2018)
+> - [Super Smash Bros. for Wii U Classic](super-smash-bros-2018) 2018
+> - [Gang Beasts World Cup](gang-beasts-2018) 2018
+> - [Just Dance 3 Invitational](just-dance-2018) (2018)
+> - [Air Hockey Universal Championship Tournament (2018)](air-hockey-2018)
+> - [Mario Kart Wii Grand Prix](mario-kart-2019) 2019
+> - [Gang Beasts World Cup](gang-beasts-2019) 2019
+> - [Just Dance 4 Invitational](just-dance-2019) (2019)
+> - [Gang Beasts World Cup](gang-beasts-2021) 2021
+> - [Mario Kart Grand Prix](mario-kart-2022) 2022
+> - [Septilence Presents: The GLCL Carball Contender’s Series](carball-contenders-2022) (2022)
+> - [Ultimate Chicken Horse Smackdown](ultimate-chicken-horse-2022) (2022)
+> - [Mario Kart Grand Prix](mario-kart-2023) 2023
+> - [Mario Kart Grand Prix](mario-kart-2025) 2025
+> - [Boomerang Fu: TURF WARS](boomerang-fu-2025) (2025)
+
+> [!note]- Trailers (14)
+> - Call of Duty 4: Modern Warfare: Connor v Braden v Ryan v James (2017)
+> - EA Sports UFC 2: James v Ryan (2017)
+> - Super Smash Bros. Brawl Classic 2017
+> - WWE 2K18 Spice Cube Invitational
+> - Call of Duty: Modern Warfare 2: Connor v Braden v Ryan v James (2018)
+> - Halo: Reach: Connor v James (2018)
+> - Super Smash Bros. for Wii U (2018)
+> - Call of Duty: Modern Warfare 3: Connor v Braden v Ryan v James (2018)
+> - Peggle: Connor v Braden (2019)
+> - Gang Beasts World Cup 2019
+> - Gang Beasts World Cup 2021
+> - Just Dance Greatest Hits Invitational (2021)
+> - Mario Kart Grand Prix 2023
+> - Valorant: Septilence v James v Big S (2025)
+
+# Quotes
+
+> “There is only one god… and it’s me!”
+>
+> — James Elliott, Call of Duty 4: Modern Warfare Trailer (2017)
+
+# Championships and Accomplishments
+
+- [GLCL Intercontinental Championship](intercontinental) (four times)
+- [GLCL Tag Team Championship](tag-team) (two times, longest-reigning) – with [Jenna Rosciszewski](jenna-rosciszewski) (1), and [Septilence](septilence) (1)
+- [GLCL Universal Championship](universal) (four times)
+- Double champion
+- Winner of the GLCL Gang Beasts Tag Team Cup (2021)
+    - With Septilence

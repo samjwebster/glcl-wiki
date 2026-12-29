@@ -5,6 +5,16 @@ tags:
     - event
 ---
 
+> [!info]+ Just Dance Greatest Hits Invitational (2021)
+> ![[Images/events/just-dance-2021.webp]]
+> > Promotional poster featuring [Braden Rosciszewski](braden-rosciszewski), [Connor Rosciszewski](connor-rosciszewski), [Fintan Bracken](fintan-bracken) (in glasses), [James Elliott](james-elliott), and [Anthony Iacovone](anthony-iacovone)
+> 
+> | | |
+> | --- | --- |
+> | **Date** | December 23, 2021 (canceled) |
+> | **Tagline** | “Let’s Groove!” |
+> | **Theme song** | “Let’s Groove” by Earth, Wind, and Fire |
+
 The 2021 Just Dance Greatest Hits Invitational was the planned third annual Just Dance tournament. It was scheduled to take place on December 23, 2021, but was canceled due to concerns over the continuing COVID-19 pandemic, particularly the rise of the Omicron variant.
 
 # Background

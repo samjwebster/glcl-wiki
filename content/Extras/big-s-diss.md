@@ -6,7 +6,7 @@ On July 18, 2025, [Big S](sam-webster) released a diss track against a selection
 
 # Background and Composition
 
-Big S is a persona of GLCL competitor Sam Webster. Before releasing the diss track, he had last appeared on May 19, 2023, in a promotional video for the [Brother v Brother II](brother-v-brother-ii) matchup between sibling rivals [Connor](connor-rosciszewski) and [Braden Rosciszewski](braden-rosciszewski). Big S is credited as the composer, producer, and lyricist of the diss track.
+Big S is a persona of GLCL competitor Sam Webster. Before releasing the diss track, he had last appeared on May 19, 2023, in a promotional video for the [Brother v Brother II](brother-vs-brother-ii) matchup between sibling rivals [Connor](connor-rosciszewski) and [Braden Rosciszewski](braden-rosciszewski). Big S is credited as the composer, producer, and lyricist of the diss track.
 
 # Lyrics
 

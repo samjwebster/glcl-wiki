@@ -16,10 +16,10 @@ tags:
 > 
 > | | |
 > | --- | --- |
-> | **Born** | May 18, 2001 |
+> | **Born** | May 18 |
 > | **Debut** | December 30, 2017 |
 > | **Aliases** | The Revolutionary <br> The People’s Champion <br> Leprechaun <br> Wannabe Robespierre |
-> | **Past Titles** | [Intercontinental](intercontinental) <br> [Tag Team](tag-team) <br> [Universal](universal) |
+> | **Past Titles** | [Intercontinental](intercontinental) <br> [Tag Team (3x)](tag-team) <br> [Universal (3x)](universal) |
 
 Fintan Bracken is a veteran competitor and decorated champion in the GLCL. Making his debut at the tail end of 2017, he quickly transformed from a struggling rookie into a dominant main-event force. Fintan is best known for his record-setting achievements, including becoming the league's third-ever [Triple Crown Champion](tags/triple-crown) and establishing the fastest timeline to complete the feat. Across his career, he held the [Intercontinental](intercontinental), [Universal](universal), and [Tag Team](tag-team) titles, representing winning alliances like [The Hoodies](hoodies) and the [Lake County Lollygaggers](lake-county-lollygaggers).
 
@@ -29,7 +29,7 @@ Fintan Bracken is a veteran competitor and decorated champion in the GLCL. Makin
 
 Fintan made his first appearance at the [Super Smash Bros. Brawl Classic](super-smash-bros-2017) on December 30, 2017. Despite a solid performance, Fintan was defeated by [James Elliott](james-elliott) in the first round.
 
-On January 13, Fintan entered the [WWE 2K18 Spice Cube Invitational](wwe-2018), teaming with [James](james-elliot) in the [Tag Team](tag-team) tournament. The two lost to [Septilence](septilence) & [Jason Abbott](jason-abbott). Fintan later lost to [Braden Rosciszewski](braden-rosciszewski) in the first round of the singles tournament.
+On January 13, Fintan entered the [WWE 2K18 Spice Cube Invitational](wwe-2018), teaming with [James](james-elliott) in the [Tag Team](tag-team) tournament. The two lost to [Septilence](septilence) & [Jason Abbott](jason-abbott). Fintan later lost to [Braden Rosciszewski](braden-rosciszewski) in the first round of the singles tournament.
 
 Fintan turned his luck around in the fall of 2018. On August 17, he beat [Braden](braden-rosciszewski) in the first round of a Pac-Man tournament to advance to the semifinals. On September 2, Fintan defeated [Hannah Syrus](hannah-syrus) to advance to the finals. He immediately faced [Anthony Iacovone](anthony-iacovone) in the finals for the vacant [Intercontinental](intercontinental) Championship. Fintan won the match to become Intercontinental Champion for the first time, becoming the first person of immigrant stock to win the title.
 
@@ -41,7 +41,7 @@ Following his back-to-back losses to [Anthony](anthony-iacovone), Fintan moved t
 
 On November 24, at the [Gang Beasts World Cup](gang-beasts-2018), [Braden](braden-rosciszewski) & Fintan fought their way through the tag team tournament. In the finals, the Tag Team Champions defeated [Spice Cube](devan-welch) & [Connor](connor-rosciszewski) in a brutal match to retain the titles and become the first Tag Team champs to walk in and out of a tournament with the titles. Fintan fought through the first two rounds of the singles tournament to make it to the finals. In the final battle, Fintan duked it out with Connor, Spice, and [Anthony Iacovone](anthony-iacovone). Connor eventually won the match and the title.
 
-The next day, Fintan rebounded with a win in Poker against [Universal](universal) Champion [Jason Abbott](jason-abbott), [Matt Berlin](matt-berlin), [Anthony](anthony-iacovone), and [Spice Cube](spice-cube). By winning the Universal Championship, Fintan became the third [Triple Crown Champion](tags/triple-crown), and the fastest individual to complete the achievement.
+The next day, Fintan rebounded with a win in Poker against [Universal](universal) Champion [Jason Abbott](jason-abbott), [Matt Berlin](matt-berlin), [Anthony](anthony-iacovone), and [Spice Cube](devan-welch). By winning the Universal Championship, Fintan became the third [Triple Crown Champion](tags/triple-crown), and the fastest individual to complete the achievement.
 
 Fintan’s first Universal title defense was against [Spice Cube](devan-welch) in Connect Four on December 14. He successfully defended the title again on December 27, in Risk: Game of Thrones against [Braden Rosciszewski](braden-rosciszewski) and [Charlie Marshall](charlie-marshall). On December 28, Fintan defended the Universal title in an Air Hockey tournament. He was eliminated in the first round by [Jenna Rosciszewski](jenna-rosciszewski), who went on to win the tournament and the title.
 
@@ -68,3 +68,35 @@ On September 30, 2022, Fintan defeated [Ryan Yanchar](ryan-yanchar) in the openi
 On December 22, Fintan was eliminated in the second round of the [Ultimate Chicken Horse Smackdown](ultimate-chicken-horse-2022). The [Lake County Lollygaggers](lake-county-lollygaggers), represented by [Sam](sam-webster) & [Braden](braden-rosciszewski), lost the [Tag Team](tag-team) Championships that night. The Lollygaggers have not appeared in tag team competition since.
 
 On June 17, 2023, Fintan interrupted his former ally and GLCL Intercontinental Champion [Braden Rosciszewski](braden-rosciszewski), launched a verbal assault on him, then challenged him to a match at the [Mario Kart Grand Prix](mario-kart-2023) on July 7. However, he later pulled out of the event and was replaced by [Jenna Rosciszewski](jenna-rosciszewski).
+
+# Appearances
+
+> [!note]- Tournaments (12)
+> - [Super Smash Bros. Brawl Classic 2017](super-smash-bros-2017)
+> - [WWE 2K18 Spice Cube Invitational](wwe-2018) (2018)
+> - [Pac-Man Intercontinental Championship Tournament (2018)](pac-man-2018)
+> - [Gang Beasts World Cup](gang-beasts-2018) 2018
+> - [Air Hockey Universal Championship Tournament (2018)](air-hockey-2018)
+> - [WWE 2K19 Spice Cube Invitational](wwe-2019) (2019)
+> - [Mario Super Sluggers World Series](mario-super-sluggers-2019) 2019
+> - [Mario Kart Wii Grand Prix](mario-kart-2019) 2019
+> - [Gang Beasts World Cup](gang-beasts-2019) 2019
+> - [Gang Beasts World Cup](gang-beasts-2021) 2021
+> - [Septilence Presents: The GLCL Carball Contender’s Series](carball-contenders-2022) (2022)
+> - [Ultimate Chicken Horse Smackdown](ultimate-chicken-horse-2022) (2022)
+
+> [!note]- Trailers (8)
+> - Super Smash Bros. for Wii U (2018)
+> - Super Mario Strikers: Fintan v Anthony (2018)
+> - Slender: Anthony v Charlie (2018)
+> - Just Dance 3 Invitational (2018)
+> - Gang Beasts World Cup 2019
+> - Gang Beasts World Cup 2021
+> - Just Dance Greatest Hits Invitational (2021)
+> - Mario Kart Grand Prix 2023
+
+# Quotes
+
+> “The only championship you’ll ever win is a consolation prize, a second-place trophy. You will be forgotten in the halls of history.”
+>
+> — Fintan Bracken, Super Mario Strikers Trailer (2018)

@@ -6,7 +6,7 @@ tags:
     - intercontinental-champion
     - tag-team-champion
     - universal-champion
-    - triple-crown-champion
+    - triple-crown
 
 ---
 
@@ -16,11 +16,10 @@ tags:
 > 
 > | | |
 > | --- | --- |
-> | **Born** | November 20, 2000 |
+> | **Born** | November 20 |
 > | **Debut** | May 10, 2017 |
 > | **Aliases** | Anger Management Anthony (by [Fintan](fintan-bracken)) <br> The Outlaw <br> Big Dog (by [Big S](sam-webster)) <br> Ant Man (by [Big S](sam-webster)) <br> Air Bud (by [Big S](sam-webster)) |
-> | **Current Titles** | [Tag Team](tag-team) (with [The Family Business](family-business)) |
-> | **Past Titles** | [Intercontinental](intercontinental) <br> [Universal](universal) |
+> | **Past Titles** | [Intercontinental (4x)](intercontinental) <br> [Tag Team (3x)](tag-team) <br> [Universal](universal) |
 
 # Anthony Iacovone
 
@@ -92,3 +91,74 @@ In October, [Big S](sam-webster) bumped into Anthony and proposed an alliance. A
 On December 27 at [Boomerang Fu: TURF WARS](boomerang-fu-2025), Anthony suggested culpability for [Emily](emily-oneil) failing to appear due to slashed tires. A debuting [Belle Ayala](belle-ayala) volunteered to stand in, but Anthony & [Big S](sam-webster) defeated the duo to win the [Tag Team](tag-team) titles. Afterwards, Anthony defeated [Jade](jade-rush) in an impromptu singles match to "convince" her to reinstate their engagement, much to her chagrin. After the event, [James Elliott](james-elliott) ruthlessly ambushed Anthony with a crowbar, raving like a lunatic about feeling disrespected in the league.
 
 On January 2, 2026, Anthony candidly admitted he was the only one in the GLCL who still respected [James](james-elliott) prior to their savage assault. The Outlaw then claimed James was past their “expiration date” and agreed to a Best-of-7 match in Call of Duty: Black Ops Cold War. On January 7, The Outlaw defeated James 4–3.
+
+# Persona and Style
+
+During the original format of the GLCL, most competitors were in high school. Their personas tended to depict exaggerated versions of their real-life personalities. In Anthony’s case, he was extremely loud, foul-mouthed, aggressive, and sported metalhead attire. After the GLCL returned from its COVID-19 hiatus in 2021, Anthony infused cowboy elements into his ensemble. He commonly wore spiked earrings, black leather jackets, black cowboy hats and boots, and ripped jeans in addition to the heavy metal t-shirts from his original wardrobe. In mid-2025, he adopted the moniker “The Outlaw” upon his exile from the [Big British Kingdom](big-british-kingdom) to further embrace this aesthetic. He gained notoriety for his increasingly violent tendencies during his 2025 feud with [Connor Rosciszewski](connor-rosciszewski), escalating into home invasions and bloody assaults.
+
+# Appearances
+
+> [!note]- Tournaments (23)
+> - [Mario Super Sluggers World Series](mario-super-sluggers-2017) 2017
+> - [WWE 2K18 Spice Cube Invitational](wwe-2018) (2018)
+> - [Mario Super Sluggers World Series](mario-super-sluggers-2018) 2018
+> - [Mario Kart Wii Grand Prix](mario-kart-2018) 2018
+> - [Shuffleboard Tag Team Championship Tournament (2018)](quiplash-dash-2018)
+> - [Pac-Man Intercontinental Championship Tournament (2018)](pac-man-2018)
+> - [Gang Beasts World Cup](gang-beasts-2018) 2018
+> - [Just Dance 3 Invitational](just-dance-2018) (2018)
+> - [WWE 2K19 Spice Cube Invitational](wwe-2019) (2019)
+> - [Guitar Hero II Heavy Metal Tournament](guitar-hero-2019) (2019)
+> - [Mario Kart Wii Grand Prix](mario-kart-2019) 2019
+> - [Gang Beasts World Cup](gang-beasts-2019) 2019
+> - [Just Dance 4 Invitational](just-dance-2019) (2019)
+> - [Gang Beasts World Cup](gang-beasts-2021) 2021
+> - [Mario Kart Grand Prix](mario-kart-2022) 2022
+> - [Septilence Presents: The GLCL Carball Contender’s Series](carball-contenders-2022) (2022)
+> - [Ultimate Chicken Horse Smackdown](ultimate-chicken-horse-2022) (2022)
+> - [Mario Kart Grand Prix](mario-kart-2023) 2023
+> - [Boomerang Fu](boomerang-fu-2023) 2023
+> - [Mario Kart Grand Prix](mario-kart-2024) 2024
+> - [GLCL Olympic Games](olympics-2024) 2024
+> - [Mario Kart Grand Prix](mario-kart-2025) 2025
+> - [Boomerang Fu: TURF WARS](boomerang-fu-2025) (2025)
+
+> [!note]- Trailers (13)
+> - Super Smash Bros. for Wii U (2018)
+> - Super Mario Strikers: Fintan v Anthony (2018)
+> - Slender: Anthony v Charlie (2018)
+> - Gang Beasts World Cup 2019
+> - Gang Beasts World Cup 2021
+> - Just Dance Greatest Hits Invitational (2021)
+> - Mario Kart Grand Prix 2023
+> - GLCL Olympic Games 2024
+> - GLCL Turf Wars 2024
+> - Worms W.M.D.: Connor v Anthony (2025)
+> - Street Fighter V: Connor v Anthony (2025)
+> - Mortal Kombat 1: Anthony v Septilence (2025)
+> - Mario Kart Grand Prix 2025
+
+# Quotes
+
+> “I am the champion, and I will forever be the champion! Nothing is gonna stop me.”
+>
+> — Anthony Iacovone after defeating [Fintan Bracken](fintan-bracken) in Frogger (2018)
+
+> “‘Ooh, shine bright like a diamond!’ Well, I got one thing to say to you, Beyonce...”
+>
+> — Iacovone mockingly referring to [Connor](connor-rosciszewski) as ‘Beyonce’ while simultaneously mistaking Rihanna for Beyonce (2021)
+
+> “Mat, I’m sorry that Billy brought you here. But you’re in the lion’s den.”
+>
+> — Iacovone to [Septilence](septilence) prior to their title match in Mortal Kombat 1 (2025)
+
+# Championships and Accomplishments
+
+- [GLCL Intercontinental Championship](intercontinental) (four times)
+- [GLCL Tag Team Championship](tag-team) (three times) – with [Fintan Bracken](fintan-bracken) (1), [Big Bad Billy](billy-wager) (1), and [Big S](sam-webster) (1)
+- [GLCL Universal Championship](universal) (one time)
+- Ninth [Triple Crown](triple-crown) Champion
+- Winner of the [Guitar Hero II Heavy Metal Tournament](guitar-hero-2019) (2019)
+- Winner of the Gang Beasts Tag Team Cup (2019)
+    - With Fintan Bracken
+- Winner of the [Gang Beasts World Cup](gang-beasts-2021) (2021)

@@ -18,7 +18,7 @@ tags:
 > 
 > | | |
 > | --- | --- |
-> | **Born** | June 3, 2000 |
+> | **Born** | June 3 |
 > | **Debut** | January 14, 2017 |
 > | **Aliases** | - The Vegan |
 > | **Past Titles** | [Intercontinental (2x)](intercontinental) <br> [Tag Team (3x)](tag-team) <br> [Universal (2x)](universal) | 
@@ -73,54 +73,52 @@ The [Intercontinental](intercontinental), [Tag Team](tag-team), and [Universal](
 After a two-and-a-half-year absence, Ryan returned to the league at the [2022 Mario Kart Grand Prix](mario-kart-2022), advancing to the second round before elimination. He subsequently entered [Septilence Presents: The GLCL Carball Contender’s Series](carball-contenders-2022), losing to [Fintan Bracken](fintan-bracken) in the opening round. On November 26, Ryan competed in a Jeopardy! Intercontinental Championship three-way match against [Charlie Marshall](charlie-marshall) and [Jenna Rosciszewski](jenna-rosciszewski), which was won by Charlie.
 
 Ryan returned for his first match in over three years on December 27, 2025, appearing as the surprise third competitor representing the [Big British Kingdom](big-british-kingdom) at [Boomerang Fu: TURF WARS](boomerang-fu-2025), where his team narrowly lost. On January 8, 2026, [Connor Rosciszewski](connor-rosciszewski) confronted Ryan regarding his unexpected return to the league. Connor defeated Ryan in a Call of Duty: Black Ops Best-of-Three series.
-<!-- 
-Appearances
-Tournaments
-Mario Super Sluggers World Series 2017
-Mario Kart Wii Grand Prix 2017
-Super Smash Bros. Brawl Classic 2017
-WWE 2K18 Spice Cube Invitational (2018)
-Mario Super Sluggers World Series 2018
-Mario Kart Wii Grand Prix 2018
-Shuffleboard Tag Team Championship Tournament (2018)
-Gang Beasts World Cup 2018
-Just Dance 3 Invitational (2018)
-Air Hockey Universal Championship Tournament (2018)
-Mario Kart Wii Grand Prix 2019
-Gang Beasts World Cup 2019
-Mario Kart Grand Prix 2022
-Septilence Presents: The GLCL Carball Contender’s Series (2022)
-Boomerang Fu: TURF WARS (2025)
-Trailers
-Call of Duty 4: Modern Warfare: Connor v Braden v Ryan v James (2017)
-EA Sports UFC 2: James v Ryan (2017)
-Super Smash Bros. Brawl Classic 2017
-WWE 2K18 Spice Cube Invitational
-Call of Duty: Modern Warfare 2: Connor v Braden v Ryan v James (2018)
-Super Smash Bros. for Wii U (2018)
-Call of Duty: Modern Warfare 3: Connor v Braden v Ryan v James (2018)
-Gang Beasts World Cup 2019
-Mario Kart Grand Prix 2023
 
-Entrance themes
-“Shady XV” by Eminem
-February 16, 2018 - November 30, 2019, December 27, 2025 - present
-“(Don’t Fear) The Reaper” by Blue Oyster Cult
-November 26, 2022
+# Appearances
 
+> [!note]- Tournaments (15)
+> - [Mario Super Sluggers World Series](mario-super-sluggers-2017) 2017
+> - [Mario Kart Wii Grand Prix](mario-kart-2017) 2017
+> - [Super Smash Bros. Brawl Classic 2017](super-smash-bros-2017)
+> - [WWE 2K18 Spice Cube Invitational](wwe-2018) (2018)
+> - [Mario Super Sluggers World Series](mario-super-sluggers-2018) 2018
+> - [Mario Kart Wii Grand Prix](mario-kart-2018) 2018
+> - [Shuffleboard Tag Team Championship Tournament (2018)](quiplash-dash-2018)
+> - [Gang Beasts World Cup](gang-beasts-2018) 2018
+> - [Just Dance 3 Invitational](just-dance-2018) (2018)
+> - [Air Hockey Universal Championship Tournament (2018)](air-hockey-2018)
+> - [Mario Kart Wii Grand Prix](mario-kart-2019) 2019
+> - [Gang Beasts World Cup](gang-beasts-2019) 2019
+> - [Mario Kart Grand Prix](mario-kart-2022) 2022
+> - [Septilence Presents: The GLCL Carball Contender’s Series](carball-contenders-2022) (2022)
+> - [Boomerang Fu: TURF WARS](boomerang-fu-2025) (2025)
 
+> [!note]- Trailers (9)
+> - Call of Duty 4: Modern Warfare: Connor v Braden v Ryan v James (2017)
+> - EA Sports UFC 2: James v Ryan (2017)
+> - Super Smash Bros. Brawl Classic 2017
+> - WWE 2K18 Spice Cube Invitational
+> - Call of Duty: Modern Warfare 2: Connor v Braden v Ryan v James (2018)
+> - Super Smash Bros. for Wii U (2018)
+> - Call of Duty: Modern Warfare 3: Connor v Braden v Ryan v James (2018)
+> - Gang Beasts World Cup 2019
+> - Mario Kart Grand Prix 2023
 
+# Quotes
 
+> “One thing you missed James, it’s not about the belt. It’s about the honor.”
+>
+> — Ryan Yanchar, EA Sports: UFC 2 Trailer (2017)
 
-Championships and accomplishments
+# Championships and Accomplishments
 
-GLCL Intercontinental Championship (two times, inaugural)
-GLCL Tag Team Championship (three times) – with Braden Rosciszewski (1), Connor Rosciszewski (1), and Jenna Rosciszewski (1)
-First-ever two-time Tag Team Champion (alongside Connor Rosciszewski)
-GLCL Universal Championship (two times)
-Double champion
-First-ever double champion
-Triple champion
-First-ever triple champion
-First Triple Crown Champion
-Winner of the GLCL Mario Kart Wii Grand Prix (2018) -->
+- [GLCL Intercontinental Championship](intercontinental) (two times, inaugural)
+- [GLCL Tag Team Championship](tag-team) (three times) – with [Braden Rosciszewski](braden-rosciszewski) (1), [Connor Rosciszewski](connor-rosciszewski) (1), and [Jenna Rosciszewski](jenna-rosciszewski) (1)
+    - First-ever two-time Tag Team Champion (alongside Connor Rosciszewski)
+- [GLCL Universal Championship](universal) (two times)
+- Double champion
+    - First-ever double champion
+- Triple champion
+    - First-ever triple champion
+- First [Triple Crown](triple-crown) Champion
+- Winner of the [GLCL Mario Kart Wii Grand Prix](mario-kart-2018) (2018)

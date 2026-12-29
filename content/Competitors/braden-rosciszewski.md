@@ -6,7 +6,7 @@ tags:
     - intercontinental-champion
     - tag-team-champion
     - universal-champion
-    - triple-crown-champion
+    - triple-crown
 
     - founding-member
 ---
@@ -17,11 +17,11 @@ tags:
 > 
 > | | |
 > | --- | --- |
-> | **Born** | March 27, 2001 |
+> | **Born** | March 27 |
 > | **Debut** | January 14, 2017 |
 > | **Aliases** |The Best That There Ever Was (by himself) <br> Beast (by himself) <br> The Left-Hand Man (as part of [The Family Business](family-business)) <br> Anger Management Braden (by [Big Bashful Billy](billy-wager)) <br> B-Dawg (by [Big S](sam-webster)) |
-> | **Current Titles** | [Tag Team](tag-team) (with [The Family Business](family-business)) |
-> | **Past Titles** | [Intercontinental](intercontinental) <br> [Universal](universal) |
+> | **Current Titles** | [Tag Team (6x)](tag-team) (with [The Family Business](family-business)) |
+> | **Past Titles** | [Intercontinental](intercontinental) <br> [Universal (3x)](universal) |
 
 Braden Rosciszewski is a founding member of the GLCL. He made his debut in the first-ever GLCL competition. A highly-decorated competitor, Braden holds the record for the longest consecutive [Intercontinental](intercontinental) Championship reign in addition to five [Tag Team](tag-team) and three [Universal](universal) titles, making him a [Triple Crown Champion](tags/triple-crown). His feuds against rivals such as [Connor Rosciszewski](connor-rosciszewski), [Big Bad Billy](billy-wager), and [James Elliott](james-elliott) have cemented his status as a main-event star. 
 
@@ -93,7 +93,7 @@ On December 27, Braden was eliminated in the first round of the [Just Dance 4 In
 
 ## Hiatus (2020–2021)
 
-The [Intercontinental](intercontinental), [Tag Team](tag-team), and [Universal](universal) Championships were put on hiatus after the [Just Dance 4 Invitational](just-dance-4), with the [Guitar Hero World Tour](guitar-hero-2020) scheduled for May 23, 2020. However, due to the COVID-19 pandemic, the event was cancelled and the hiatus was extended until further notice. Braden was scheduled to face Universal Champion [James Elliott](james-elliott) and [Connor](connor-rosciszewski) in a 3-way match at the Guitar Hero World Tour event. 
+The [Intercontinental](intercontinental), [Tag Team](tag-team), and [Universal](universal) Championships were put on hiatus after the [Just Dance 4 Invitational](just-dance-2019), with the [Guitar Hero World Tour](guitar-hero-2020) scheduled for May 23, 2020. However, due to the COVID-19 pandemic, the event was cancelled and the hiatus was extended until further notice. Braden was scheduled to face Universal Champion [James Elliott](james-elliott) and [Connor](connor-rosciszewski) in a 3-way match at the Guitar Hero World Tour event. 
 
 After almost two years of inactivity, the third annual [Gang Beasts World Cup](gang-beasts-2021) was announced on September 3, 2021. Braden returned at the event on November 27, but came up short in both tag team and singles action.
 
@@ -102,9 +102,9 @@ Braden failed to win [Universal](universal) or [Intercontinental](intercontinent
 
 Braden challenged [Charlie Marshall](charlie-marshall) for the latter’s [IC](intercontinental) title in PGA Tour 2K21 on July 23. Despite mounting several comebacks, early trap pitfalls held Braden back from being able to defeat the champion.
 
-On September 17, Braden entered [Septilence Presents: The GLCL Carball Contender’s Series](carball-contenders-2022) and defeated his brother [Connor](connor-rosciszewski) 1-on-1 for the first time ever. Afterwards, Connor began peddling conspiracy theories on social media accusing Braden of cheating, even starting the hashtag ``#BradenFraud''. After learning that his next opponent would be [Billy](billy-wager), the demon he failed to slay in Madden, Braden overzealously requested his next match be pushed up to October 7. His audacity proved to be his undoing, and Billy once again defeated his former mentor to eliminate Braden from the tournament.
+On September 17, Braden entered [Septilence Presents: The GLCL Carball Contender’s Series](carball-contenders-2022) and defeated his brother [Connor](connor-rosciszewski) 1-on-1 for the first time ever. Afterwards, Connor began peddling conspiracy theories on social media accusing Braden of cheating, even starting the hashtag “#BradenFraud”. After learning that his next opponent would be [Billy](billy-wager), the demon he failed to slay in Madden, Braden overzealously requested his next match be pushed up to October 7. His audacity proved to be his undoing, and Billy once again defeated his former mentor to eliminate Braden from the tournament.
 
-In November, [Connor](connor-rosciszewski) staged an ``#OccupyGLCL'' protest in Columbus, Ohio. He led a rally bemoaning the GLCL’s "failure" to stop Braden’s purported fraud, and claimed "the people" wanted to see him as GLCL [Intercontinental](intercontinental) Champion. 
+In November, [Connor](connor-rosciszewski) staged an “#OccupyGLCL” protest in Columbus, Ohio. He led a rally bemoaning the GLCL’s "failure" to stop Braden’s purported fraud, and claimed "the people" wanted to see him as GLCL [Intercontinental](intercontinental) Champion. 
 
 On December 22, Braden captured the [Tag Team](tag-team) Championships as part of the [Lake County Lollygaggers](lake-county-lollygaggers), alongside [Fintan Bracken](fintan-bracken) and [Sam Webster](sam-webster). However, on December 30, at the [Ultimate Chicken Horse Smackdown](ultimate-chicken-horse-2022), [Connor](connor-rosciszewski) won the [IC](intercontinental) title for a sixth time and secured Braden’s Tag Team titles (alongside [Septilence](septilence)) to add insult to injury. Following the main event, the two exchanged heated remarks.
 
@@ -112,7 +112,7 @@ On December 22, Braden captured the [Tag Team](tag-team) Championships as part o
 
 Braden made an address to the GLCL on June 17, asserting that his business with [Connor](connor-rosciszewski) was firmly in the past. He was interrupted by [Fintan Bracken](fintan-bracken), who insulted Braden and challenged him to a match for the [IC](intercontinental) title at the [Mario Kart Grand Prix](mario-kart-2023). Fintan later pulled out of the event and was replaced by [Jenna Rosciszewski](jenna-rosciszewski). On July 7, Braden defeated Jenna in an acclaimed match. After the main event, [James Elliott](james-elliott) (who earned an IC title opportunity by winning the tournament earlier that night), Jenna, and [Big Bad Billy](billy-wager) stood tall as [The Hive](hive), cementing themselves as Braden’s rivals.
 
-On October 21, Braden defended the [Intercontinental](intercontinental) Championship against [James](james-elliott) exactly six years after they last faced off for the title in Kinect Sports. This time around, Braden had James’ number in Rocket League as he successfully vanquished the second [Friend in Fear](friend-in-fear), taking out both of [Big Bad Billy’s](billy-wager) cultists. Braden personally selected Billy as his next challenger, wanting to cut off the head of the snake to finally destroy the monster he created.
+On October 21, Braden defended the [Intercontinental](intercontinental) Championship against [James](james-elliott) exactly six years after they last faced off for the title in Kinect Sports. This time around, Braden had James’ number in Rocket League as he successfully vanquished the second [Friend in Fear](friends-in-fear), taking out both of [Big Bad Billy’s](billy-wager) cultists. Braden personally selected Billy as his next challenger, wanting to cut off the head of the snake to finally destroy the monster he created.
 
 On November 23, Braden shockingly reunited with [Connor](connor-rosciszewski) to reform [The Twins](twins) and defeat [Jenna](jenna-rosciszewski) & [Big Bad Billy](billy-wager) (who stood in for James) for the [Tag Team](tag-team) titles. Having defeated both of Billy’s cultists and taken their titles, Braden looked to carry that momentum into Boomerang Fu for the final battle with his nemesis.
 
@@ -126,12 +126,67 @@ Braden was eliminated in the first round of the [2024 Mario Kart Grand Prix](mar
 
 On July 20, Braden unsuccessfully challenged [Charlie Marshall](charlie-marshall) for the GLCL [Intercontinental](intercontinental) Championship in NBA 2K23.
 
-On November 30, a 4-on-4 elimination match was scheduled to end the feud between [The Family Business](family-buseinss) and [Billy](billy-wager). Billy--now going by Big British Billy after [The Twins’](twins) numerous assaults left him with brain trauma and a new identity--recruited [Anthony](anthony-iacovone), [Septilence](septilence), and [Charlie Nunes](charlie-nunes) to fight alongside him as the [Big British Kingdom](big-british-kingdom). Unfortunately, due to severe weather, both [Braden](braden-rosciszewski) and honorary member [James](james-elliott) (who aligned with The Family Business due to a mutual disdain for Billy) pulled out of the event and the match was cancelled.
+On November 30, a 4-on-4 elimination match was scheduled to end the feud between [The Family Business](family-business) and [Billy](billy-wager). Billy--now going by Big British Billy after [The Twins’](twins) numerous assaults left him with brain trauma and a new identity--recruited [Anthony](anthony-iacovone), [Septilence](septilence), and [Charlie Nunes](charlie-nunes) to fight alongside him as the [Big British Kingdom](big-british-kingdom). Unfortunately, due to severe weather, both [Braden](braden-rosciszewski) and honorary member [James](james-elliott) (who aligned with The Family Business due to a mutual disdain for Billy) pulled out of the event and the match was cancelled.
 
-At the [2025 Mario Kart Grand Prix](mario-kart-2025) on June 14, Connor confronted his siblings, questioning their absence during [Anthony’s](anthony-iacovone) brutal beatdown. [Braden](braden-rosciszewski) pointed out that Connor didn’t ask for help, which only angered Connor. [Jenna](jenna-rosciszewski) cooled things down and rallied the trio, assuring her brothers that the [Family Business](family-business) would surely regain the [Intercontinental](intercontinental) Championship if all three made it to the main event. However, none of the three qualified to the finals. After the main event, [Big British Billy](big-british-billy) took to the podium to celebrate the win of his accomplice, [Septilence](septilence). Suddenly, gunshots rang out in the air and Septilence tackled Billy to the floor. Septilence then escorted Billy to safety after a bloodied Billy raised his fist in the air, chanting “Fight! Fight! Fight!” in defiance to the apparent assassination attempt.
+At the [2025 Mario Kart Grand Prix](mario-kart-2025) on June 14, Connor confronted his siblings, questioning their absence during [Anthony’s](anthony-iacovone) brutal beatdown. [Braden](braden-rosciszewski) pointed out that Connor didn’t ask for help, which only angered Connor. [Jenna](jenna-rosciszewski) cooled things down and rallied the trio, assuring her brothers that the [Family Business](family-business) would surely regain the [Intercontinental](intercontinental) Championship if all three made it to the main event. However, none of the three qualified to the finals. After the main event, [Big British Billy](billy-wager) took to the podium to celebrate the win of his accomplice, [Septilence](septilence). Suddenly, gunshots rang out in the air and Septilence tackled Billy to the floor. Septilence then escorted Billy to safety after a bloodied Billy raised his fist in the air, chanting “Fight! Fight! Fight!” in defiance to the apparent assassination attempt.
 
 On July 4, [Big British Billy](billy-wager) accused [The Family Business](family-business) of orchestrating the attack and challenged any one of the trio to face him in Overwatch 2. Connor accepted the challenge and the match was set for July 11. At the event, Connor defeated Billy 9–1. Despite this, the siblings were informed on July 25 that they were ordered by court to take a polygraph test to prove their innocence. On September 19, the trio was interrogated by an anonymous MI6 agent. Ultimately, the lie detector determined the three were innocent, and they were free to go.
 
 At [Boomerang Fu: TURF WARS](boomerang-fu-2025) on December 27, Braden and his siblings defeated the [Big British Kingdom](big-british-kingdom) once and for all to end their nearly 2-year-long feud.
 
 On January 9, 2026, Braden staked his claim to the [Intercontinental](intercontinental) Championship. As the longest-reigning champion in the title’s history, Braden asserted that his claim to the title was absolute. [Big S](sam-webster) would go on to defeat Braden in Bloons TD 6 on February 8.
+
+# Persona and Style
+
+During the original format of the GLCL, most competitors were in high school. Their personas tended to depict exaggerated versions of their real-life personalities. In Braden’s case, he was extremely aggressive, physically dominant, and often appeared shirtless. After the GLCL returned from its COVID-19 hiatus in 2021, Braden debuted a new look and character. Clad in a grey denim jacket and silver chain, he set out to redefine his legacy by definitively winning the [GLCL Intercontinental Championship](intercontinental). In March 2024, Braden became “The Left Hand Man” of his sister [Jenna](jenna-rosciszewski). As a member of [The Family Business](family-business), he began to wear a white suit jacket and a black leather glove on his left hand.
+
+# Appearances
+
+> [!note]- Tournaments (26)
+> - [Mario Super Sluggers World Series](mario-super-sluggers-2017) 2017
+> - [Mario Kart Wii Grand Prix](mario-kart-2017) 2017
+> - [Super Smash Bros. Brawl Classic 2017](super-smash-bros-2017)
+> - [WWE 2K18 Spice Cube Invitational](wwe-2018) (2018)
+> - [Mario Super Sluggers World Series](mario-super-sluggers-2018) 2018
+> - [Mario Kart Wii Grand Prix](mario-kart-2018) 2018
+> - [Shuffleboard Tag Team Championship Tournament (2018)](quiplash-dash-2018)
+> - [Pac-Man Intercontinental Championship Tournament (2018)](pac-man-2018)
+> - [Gang Beasts World Cup](gang-beasts-2018) 2018
+> - [Just Dance 3 Invitational](just-dance-2018) (2018)
+> - [WWE 2K19 Spice Cube Invitational](wwe-2019) (2019)
+> - [Mario Super Sluggers World Series](mario-super-sluggers-2019) 2019
+> - [Mario Kart Wii Grand Prix](mario-kart-2019) 2019
+> - [Gang Beasts World Cup](gang-beasts-2019) 2019
+> - [Just Dance 4 Invitational](just-dance-2019) (2019)
+> - [Gang Beasts World Cup](gang-beasts-2021) 2021
+> - [Mario Kart Grand Prix](mario-kart-2022) 2022
+> - [Madden NFL 22 Pro Bowl](madden-2022) (2022)
+> - [Septilence Presents: The GLCL Carball Contender’s Series](carball-contenders-2022) (2022)
+> - [Ultimate Chicken Horse Smackdown](ultimate-chicken-horse-2022) (2022)
+> - [Mario Kart Grand Prix](mario-kart-2023) 2023
+> - [Boomerang Fu](boomerang-fu-2023) (2023)
+> - [Mario Kart Grand Prix](mario-kart-2024) 2024
+> - [GLCL Olympic Games](olympics-2024) 2024
+> - [Mario Kart Grand Prix](mario-kart-2025) 2025
+> - [Boomerang Fu: TURF WARS](boomerang-fu-2025) (2025)
+
+> [!note]- Trailers (13)
+> - Call of Duty 4: Modern Warfare: Connor v Braden v Ryan v James (2017)
+> - Super Smash Bros. Brawl Classic 2017
+> - WWE 2K18 Spice Cube Invitational
+> - Call of Duty: Modern Warfare 2: Connor v Braden v Ryan v James (2018)
+> - Super Smash Bros. for Wii U (2018)
+> - Call of Duty: Modern Warfare 3: Connor v Braden v Ryan v James (2018)
+> - Peggle: Connor v Braden (2019)
+> - Gang Beasts World Cup 2019
+> - Gang Beasts World Cup 2021
+> - Just Dance Greatest Hits Invitational (2021)
+> - Madden NFL 22 Pro Bowl Trailer (2022)
+> - EA Sports UFC 4: Connor v Braden - Brother vs. Brother II (2023)
+> - GLCL Turf Wars (2024)
+
+# Quotes
+
+> “This day marks the end of your legacy, and the start of mine.”
+>
+> — Braden Rosciszewski, Peggle Trailer (2019)
